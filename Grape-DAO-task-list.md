@@ -25,4 +25,3 @@
 - Moderate (Discord / Calls)
 - Call Documentation Upkeep (Discord / Recap)
 - Moderate (Discourse / Admin)
-- Product UAT
