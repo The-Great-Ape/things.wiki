@@ -1,0 +1,28 @@
+# Task List
+
+- Metrics: Work (Track)
+- Metrics: Work (Monitor)
+- Moderate (Discord / Calls)
+- Call Documentation Upkeep (Discord / Recap)
+- Moderate (Discourse / Admin)
+- Product UAT
+- Quality Control Quorum Committee (Admin/Spreadsheet/Metrics/Pools/Emissions)
+- Creative Content & Videography
+- Product Updates - Code Pushes
+- Exploratory Committee
+- Partner Relationship Communications
+- Documentation: DAO & Community
+- Metrics: DAO (Track & Monitor)
+- Management: Calendar/Event
+- Metrics: Syndicate (Track, Monitor, Update)
+- Workshop Organizer & Participants
+- Social Media (Twitter)
+- Discord Admin & Management
+- Research, Alpha, Tokens & NFTs
+- Treasury Controller & Grape Emissions Execution Committee
+- Metrics: Work (Track)
+- Metrics: Work (Monitor)
+- Moderate (Discord / Calls)
+- Call Documentation Upkeep (Discord / Recap)
+- Moderate (Discourse / Admin)
+- Product UAT
